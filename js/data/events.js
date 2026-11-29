@@ -1069,6 +1069,34 @@ Wir freuen uns auf ein Wiedersehen in Eckartsberga.`,
     registrationRequired: true,
     archive: true,
     featured: false
+  },
+  {
+    id: 39,
+    slug: "adventspokal-wurfscheibenschiessen-lossa-2026",
+    title: "Adventspokal Wurfscheibenschießen 2026",
+    shortTitle: "Adventspokal Wurfscheibenschießen",
+    category: "Pokalwettkampf",
+    start: "2026-12-05T13:00:00",
+    end: "2026-12-06T13:00:00",
+    venueId: "schiessstand-lossa",
+    organizer: "Großkaliberschützenverein Lossa 1995 e.V.",
+    description:
+      "Der Adventspokal ist ein zweitägiger Wettbewerb im Wurfscheibenschießen. Geschossen werden Serien zu je 25 Tauben; die beiden besten Serien zählen für die Einzelwertung. Schießzeiten sind Samstag von 13 bis 16 Uhr und Sonntag von 9 bis 13 Uhr; das Stechen findet am Sonntag um 13 Uhr statt.",
+    image: null,
+    gallery: [],
+    documents: [
+      {
+        label: "Ausschreibung Adventspokal Wurfscheibenschießen 2026",
+        url: "assets/documents/events/2026/2026_11_29 Ausschreibung Adventspokal Wurfscheibenschießen 2026.png",
+        type: "announcement"
+      }
+    ],
+    downloads: [],
+    results: [],
+    externalLinks: [],
+    registrationRequired: false,
+    archive: true,
+    featured: false
   }
 ];
 
