@@ -1097,6 +1097,27 @@ Wir freuen uns auf ein Wiedersehen in Eckartsberga.`,
     registrationRequired: false,
     archive: true,
     featured: false
+  },
+  {
+    id: 40,
+    slug: "silvesterpreisschiessen-apolda-2026",
+    title: "27. Silvesterpreisschießen der Vereinsbrauerei Apolda GmbH",
+    shortTitle: "27. Silvesterpreisschießen",
+    category: "Schießwettkampf",
+    start: "2026-12-31T09:00:00",
+    venueId: "schiesssportanlage-apolda-heusdorf",
+    organizer: "Büchsenschützengesellschaft 1775 Apolda e.V.",
+    description:
+      "Die Büchsenschützengesellschaft 1775 Apolda lädt am 31. Dezember 2026 zum 27. Silvesterpreisschießen der Vereinsbrauerei Apolda GmbH ein. Geschossen wird mit Sportpistole und Luftgewehr in drei Disziplinen. Beginn ist um 9 Uhr, Meldeschluss um 11 Uhr; die Siegerehrung ist gegen 12 Uhr vorgesehen.",
+    image: null,
+    gallery: [],
+    documents: [],
+    downloads: [],
+    results: [],
+    externalLinks: [],
+    registrationRequired: true,
+    archive: true,
+    featured: false
   }
 ];
 
