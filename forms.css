@@ -161,27 +161,74 @@
 }
 
 .contact-bank {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 12px 48px;
   max-width: 900px;
   margin-top: 64px;
-  padding-top: 32px;
+  padding-top: 40px;
   border-top: 1px solid rgba(112, 76, 41, 0.2);
 }
 
+.contact-bank h2 {
+  margin: 0;
+  font-size: clamp(1.65rem, 3vw, 2rem);
+  letter-spacing: -0.025em;
+}
+
+.contact-bank p {
+  color: #5d5145;
+  text-wrap: pretty;
+}
+
 .contact-bank-details {
+  grid-column: 2;
+  grid-row: 1 / span 3;
+  align-self: center;
   display: grid;
   grid-template-columns: max-content minmax(0, 1fr);
-  gap: 12px 24px;
-  margin-block: 24px;
+  padding: 6px 24px;
+  line-height: 1.6rem;
+  border-left: 4px solid var(--color-gold);
+  border-radius: 0 12px 12px 0;
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.contact-bank-details > * {
+  padding-block: 12px;
+}
+
+.contact-bank-details > :where(:nth-child(n + 3)) {
+  border-top: 1px solid rgba(112, 76, 41, 0.16);
 }
 
 .contact-bank-details dt {
+  padding-right: 24px;
+  color: #6a5d50;
+  font-size: 0.9rem;
   font-weight: 700;
 }
 
 .contact-bank-details dd {
-  margin: 0;
+  color: var(--color-dark);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
   overflow-wrap: anywhere;
   hyphens: none;
+  user-select: all;
+}
+
+@media (max-width: 900px) {
+  .contact-bank {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    margin-top: 48px;
+    padding-top: 32px;
+  }
+
+  .contact-bank-details {
+    grid-area: auto;
+  }
 }
 
 @media (max-width: 820px) {
@@ -199,11 +246,17 @@
 @media (max-width: 480px) {
   .contact-bank-details {
     grid-template-columns: minmax(0, 1fr);
-    row-gap: 4px;
+    padding-inline: 18px;
   }
 
-  .contact-bank-details dd:not(:last-child) {
-    margin-bottom: 12px;
+  .contact-bank-details dt {
+    padding: 12px 0 2px;
+    line-height: 1.4;
+  }
+
+  .contact-bank-details dd {
+    padding-top: 0;
+    border-top: 0;
   }
 
   .contact-overview {
