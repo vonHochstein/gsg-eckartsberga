@@ -160,6 +160,30 @@
   color: var(--color-red);
 }
 
+.contact-bank {
+  max-width: 900px;
+  margin-top: 64px;
+  padding-top: 32px;
+  border-top: 1px solid rgba(112, 76, 41, 0.2);
+}
+
+.contact-bank-details {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 12px 24px;
+  margin-block: 24px;
+}
+
+.contact-bank-details dt {
+  font-weight: 700;
+}
+
+.contact-bank-details dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+  hyphens: none;
+}
+
 @media (max-width: 820px) {
   .contact-overview {
     padding: 72px 22px;
@@ -173,6 +197,15 @@
 }
 
 @media (max-width: 480px) {
+  .contact-bank-details {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 4px;
+  }
+
+  .contact-bank-details dd:not(:last-child) {
+    margin-bottom: 12px;
+  }
+
   .contact-overview {
     padding: 58px 16px;
   }
