@@ -105,6 +105,42 @@
   font-weight: 800;
 }
 
+.imprint-bank-details {
+  margin-top: 16px;
+  max-width: 820px;
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  padding: 6px 24px;
+  line-height: 1.6rem;
+  border-left: 4px solid var(--color-gold);
+  border-radius: 0 12px 12px 0;
+  background: #fbf8f2;
+}
+
+.imprint-bank-details > * {
+  padding-block: 12px;
+}
+
+.imprint-bank-details > :where(:nth-child(n + 3)) {
+  border-top: 1px solid rgba(112, 76, 41, 0.16);
+}
+
+.imprint-bank-details dt {
+  padding-right: 24px;
+  color: #6a5d50;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.imprint-bank-details dd {
+  color: var(--color-dark);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+  hyphens: none;
+  user-select: all;
+}
+
 @media (max-width: 820px) {
   .privacy-overview {
     padding: 72px 22px;
@@ -112,6 +148,21 @@
 }
 
 @media (max-width: 480px) {
+  .imprint-bank-details {
+    grid-template-columns: minmax(0, 1fr);
+    padding-inline: 18px;
+  }
+
+  .imprint-bank-details dt {
+    padding: 12px 0 2px;
+    line-height: 1.4;
+  }
+
+  .imprint-bank-details dd {
+    padding-top: 0;
+    border-top: 0;
+  }
+
   .privacy-overview {
     padding: 58px 16px;
   }
