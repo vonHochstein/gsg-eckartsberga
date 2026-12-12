@@ -1872,31 +1872,34 @@ abbr[title] {
   }
 
   .timeline-card-inner {
-    grid-template-columns: 72px minmax(0, 1fr);
+    --tile-size: 72px;
+    grid-template-columns: var(--tile-size) minmax(0, 1fr);
     column-gap: 14px;
     row-gap: 0;
     padding: 22px;
   }
 
   .timeline-card-inner.has-organizer-logo {
-    grid-template-columns: 72px minmax(0, 1fr) 72px;
+    grid-template-columns: var(--tile-size) minmax(0, 1fr) var(--tile-size);
   }
 
   .timeline-identity {
     display: contents;
   }
 
+  .timeline-organizer-logo,
+  .timeline-date {
+    width: var(--tile-size);
+    height: var(--tile-size);
+  }
+
   .timeline-organizer-logo {
-    width: 72px;
-    height: 72px;
     grid-column: 3;
     grid-row: 1 / span 2;
     align-self: start;
   }
 
   .timeline-date {
-    width: 72px;
-    height: 72px;
     grid-column: 1;
     grid-row: 1 / span 2;
     align-self: start;
@@ -2186,7 +2189,9 @@ html[data-development-data="active"] .site-footer {
     transform-origin: top center;
     flex-direction: column;
     gap: 2px;
-    overflow: hidden;
+    max-height: calc(100vh - 100% - 24px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
     padding: 8px;
     background: rgba(17, 17, 17, 0.96);
     border: 1px solid rgba(255, 255, 255, 0.1);
@@ -2209,6 +2214,7 @@ html[data-development-data="active"] .site-footer {
 
   .main-nav a {
     position: relative;
+    flex-shrink: 0;
     padding: 14px 16px;
     border-radius: 12px;
     color: var(--color-white);
@@ -2474,6 +2480,17 @@ html[data-development-data="active"] .site-footer {
   overflow-wrap: anywhere;
 }
 
+@media (width < 360px) {
+  .timeline-card-inner {
+    --tile-size: 52px;
+    column-gap: 8px;
+  }
+
+  .timeline-day {
+    font-size: 1.5rem;
+  }
+}
+
 @media (max-width: 820px) {
   :root {
     --display-heading-scale: 0.8; /* Set to 1 to restore previous heading sizes. */
@@ -2485,6 +2502,14 @@ html[data-development-data="active"] .site-footer {
   @media (max-width: 820px) {
     html {
       zoom: var(--mobile-page-scale);
+    }
+
+    .main-nav {
+      max-height: calc(100dvh / var(--mobile-page-scale) - 100% - 24px);
+    }
+
+    .gallery-feature figcaption {
+      bottom: 96px;
     }
 
     html button[class],
